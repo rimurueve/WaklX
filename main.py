@@ -51,7 +51,7 @@ def show_banner():
 ║                                                                          ║
 ║  ┌────────────────────────────────────────────────────────────────────┐  ║
 ║  │  {Colors.GREEN}СТАТУС: АКТИВИРОВАН{Colors.RED}                                               │  ║
-║  │  {Colors.CYAN}УСТРОЙСТВО: {sys.platform}{Colors.RED}                                              │  ║
+║  │  {Colors.CYAN}УСТРОЙСТВО: {sys.platform}{Colors.RED}                                               │  ║
 ║  │  {Colors.CYAN}ПИТОН ВЕРСИЯ: {sys.version.split()[0]}{Colors.RED}                                             │  ║
 ║  │  {Colors.CYAN}ДОСТУПНО МОДУЛЕЙ: 24{Colors.RED}                                              │  ║
 ║  └────────────────────────────────────────────────────────────────────┘  ║
