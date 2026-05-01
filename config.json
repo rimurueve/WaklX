@@ -1,0 +1,22 @@
+﻿{
+    "version": "3.0.0",
+    "name": "WaklX",
+    "author": "SWILL CREW",
+    "created": "26.09.2025",
+    "modules": {
+        "network_scanner": true,
+        "android_exploits": true,
+        "apk_generator": true,
+        "wifi_attacks": true,
+        "data_theft": true,
+        "ddos": true,
+        "social_engineering": true,
+        "info_gathering": true
+    },
+    "settings": {
+        "adb_port": 5555,
+        "default_timeout": 30,
+        "max_threads": 100,
+        "log_enabled": true
+    }
+}
